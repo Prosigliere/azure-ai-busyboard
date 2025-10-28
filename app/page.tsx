@@ -6,6 +6,7 @@ import {
   Brain,
   Heart,
   FileSpreadsheet,
+  Pizza,
 } from "lucide-react";
 
 const tools = [
@@ -43,6 +44,13 @@ const tools = [
     icon: FileSpreadsheet,
     href: "/document-intelligence",
     color: "bg-orange-500",
+  },
+  {
+    title: "Pizza Toppings",
+    description: "Browse available pizza toppings with dietary information",
+    icon: Pizza,
+    href: "/pizza-toppings",
+    color: "bg-red-500",
   },
 ];
 
